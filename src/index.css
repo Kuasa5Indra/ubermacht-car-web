@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "ubermacht";
+  default: true;
+  prefersdark: false;
+  color-scheme: light;
+
+  /* Primary Brand Colors */
+  --color-primary: #1c69d4; /* BMW Blue */
+  --color-primary-content: #ffffff;
+  
+  --color-secondary: #0653b6; /* BMW Focus Blue */
+  --color-secondary-content: #ffffff;
+  
+  --color-accent: #262626; /* Near Black */
+  --color-accent-content: #ffffff;
+
+  /* Neutral Scale */
+  --color-neutral: #262626;
+  --color-neutral-content: #ffffff;
+
+  /* Base Surface Colors */
+  --color-base-100: #ffffff;
+  --color-base-200: #f2f2f2;
+  --color-base-300: #e6e6e6;
+  --color-base-content: #262626;
+
+  /* Semantic Colors */
+  --color-info: #1c69d4;
+  --color-info-content: #ffffff;
+  --color-success: #008b00;
+  --color-success-content: #ffffff;
+  --color-warning: #e09d00;
+  --color-warning-content: #ffffff;
+  --color-error: #cc0000;
+  --color-error-content: #ffffff;
+
+  /* Border Radius - ZERO (BMW Identity) */
+  --radius-selector: 0rem;
+  --radius-field: 0rem;
+  --radius-box: 0rem;
+
+  /* Other Configs */
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 0; /* Flat, industrial look */
+  --noise: 0;
+}
+
+@theme {
+  --font-bmw: "Inter", "Helvetica", "Arial", sans-serif;
+}
+
+body {
+  font-family: var(--font-bmw);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Utilities for BMW Style Typography */
+@layer utilities {
+  .text-display-hero {
+    @apply text-[60px] font-light uppercase leading-[1.30] tracking-tight;
+  }
+  .text-section-heading {
+    @apply text-[32px] font-normal leading-[1.30] tracking-tight;
+  }
+  .text-nav-emphasis {
+    @apply text-[18px] font-black leading-[1.30] tracking-tight;
+  }
+}
